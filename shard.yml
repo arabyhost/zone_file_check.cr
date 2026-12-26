@@ -1,0 +1,16 @@
+name: zone_file_check
+version: 1.0.0
+
+description: |
+  Reads a DNS zone file and says what is wrong with it: missing dots, CNAME conflicts, SPF, DMARC and MX mistakes.
+
+authors:
+  - ArabyHost <support@arabyhost.com>
+
+crystal: ">= 1.10.0, < 2.0.0"
+
+license: MIT
+
+homepage: https://arabyhost.com/en/tools/zone-file-checker/
+repository: https://github.com/arabyhost/zone_file_check.cr
+documentation: https://crystaldoc.info/github/arabyhost/zone_file_check.cr
