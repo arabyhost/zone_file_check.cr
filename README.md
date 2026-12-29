@@ -109,3 +109,7 @@ open an issue with the line that caused it.
 
 Made by [ArabyHost](https://arabyhost.com/en/), a web host in Cairo. The code was written with the help
 of Claude, an AI model, and is tested as described above. MIT licence.
+
+## بالعربية
+
+مكتبة Crystal تقرأ ملف منطقة DNS قبل نشره، وتقول ما الخطأ فيه: السطر، ورمز قصير، وجملة تشرح ما الذي تغيّره. لا تسأل أي خادم. من [عربي هوست](https://arabyhost.com/domain-registration/)، لحجز الدومينات والاستضافة.
